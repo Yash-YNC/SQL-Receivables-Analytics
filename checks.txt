@@ -1,0 +1,9 @@
+PASS  45 duplicate postings and one unmatched receipt isolated
+PASS  Posting IDs unique after exact deduplication
+PASS  Ledger preserves 4800 unique invoices
+PASS  No negative balances
+PASS  Cash cut-off ties to independent receipt sum
+PASS  Customer totals equal invoice source
+PASS  No immature invoice in cohort denominator
+PASS  Complete monthly series per segment
+PASS  SQLite integrity
